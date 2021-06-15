@@ -13,7 +13,7 @@
 
 **3. Go to your discord > user settings > BetterDiscord section > Themes and click "Open theme folder".**
 
-**4. Move Daek+.theme file into theme folder.**
+**4. Move Dark+.theme file into theme folder.**
 
 **5. Go to BetterDiscord section > Themes and turn on the theme.**
 

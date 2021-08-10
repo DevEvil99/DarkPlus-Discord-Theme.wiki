@@ -7,7 +7,7 @@
 **[Click Here](https://devevil.xyz/preview/dark+/dark+-preview)**
 
 ## **Download**
-**[Download](https://devevil.xyz/darkplus)**
+**[Download](https://betterdiscord.app/theme/Dark%2B)**
 
 ## **Installation**
 **1. Download BetterDiscord**

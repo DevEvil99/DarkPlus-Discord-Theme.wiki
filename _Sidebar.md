@@ -1,3 +1,3 @@
-**Author : [DevEvil#8745](https://discords.com/bio/p/devevil)** <br>
-**Website : [DevEvil.xyz](https://devevil.xyz)** <br>
-**Download : [DevEvil.xyz/darkplus](https://devevil.xyz/darkplus)**
+**Support Server : [DevEvil Community](https://dsc.gg/devevil)** <br>
+**Website : [DevEvil.xyz](https://devevil.com)** <br>
+**Download : [Dark+ on BetterDiscord](https://betterdiscord.app/theme/Dark%2B)**

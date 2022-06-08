@@ -1,10 +1,10 @@
 # **Welcome to the Dark+ Discord Theme wiki**
 
-**Theme Anatomy**
+**Theme Anatomy (This image is the first version of the Dark+, I'm lazy that's why I don't changed it yet)**
 ![Dark+ Anatomy](https://cdn.discordapp.com/attachments/468141324906921984/854283827047432223/dark-help.png)
 
 ## **Preview**
-**[Click Here](https://devevil.xyz/preview/dark+/dark+-preview)**
+**[Click Here](https://devevil.com/theme-preview/dark+)**
 
 ## **Download**
 **[Download](https://betterdiscord.app/theme/Dark%2B)**
@@ -20,6 +20,6 @@
 
 **5. Go to BetterDiscord section > Themes and turn on the theme.**
 
-**If you got any problem with the theme [contact me](https://devevil.xyz/contact)**
+**If you have any problem with the theme [contact me](https://devevil.com/contact)**
 
 ![Dark+](https://cdn.discordapp.com/attachments/468141324906921984/854286754566766612/Dark.jpg)

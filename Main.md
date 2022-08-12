@@ -1,6 +1,6 @@
 # **Welcome to the Dark+ Discord Theme wiki**
 
-**Theme Anatomy (This image is the first version of the Dark+, I'm lazy that's why I don't changed it yet)**
+**Theme Anatomy (This image is the first version of Dark+, I'm lazy so I haven't changed it yet)**
 ![Dark+ Anatomy](https://cdn.discordapp.com/attachments/468141324906921984/854283827047432223/dark-help.png)
 
 ## **Preview**
